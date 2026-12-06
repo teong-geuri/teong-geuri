@@ -64,7 +64,7 @@
 <div align="center">
   <a href="mailto:teonggeuri@teonggeuri.kr">Email</a>
   ·
-  <a href="https://github.com/janganene">GitHub</a>
+  <a href="https://github.com/teong-geuri">GitHub</a>
 
 <br />
 
