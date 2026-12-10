@@ -6,12 +6,12 @@
   <a href="https://github.com/teong-geuri">
     <img src="https://img.shields.io/badge/GitHub-teong--geuri-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub badge" />
   </a>
-  <a href="mailto:janganene@gmail.com">
+  <a href="mailto:teonggeuri@teonggeuri.kr">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email badge" />
   </a>
-  <a href="https://discordapp.com/users/1308350938385223680">
+  <!-- <a href="https://discordapp.com/users/1308350938385223680">
     <img src="https://img.shields.io/badge/discord-teong__geuri-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Badge">
-  </a>
+  </a> -->
 </div>
 
 ## Tech Stack
